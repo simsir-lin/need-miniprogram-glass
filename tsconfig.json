@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "module": "CommonJS",
+    "target": "es2017",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "noImplicitThis": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "strict": true,
+    "strictPropertyInitialization": true,
+    "lib": ["es2015", "es2017"],
+    "types": ["./types"],
+    "paths": {
+      "need-miniprogram-glass/*": ["./types/*"]
+    }
+  },
+  "include": [
+    "src/**/*",
+    "types/index.d.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

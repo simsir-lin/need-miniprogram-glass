@@ -1,0 +1,50 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/demo/demo",
+    "pages/webview/webview"
+  ],
+  "subpackages": [
+    {
+      "root": "pages-component",
+      "pages": [
+        "glass-view/glass-view"
+      ]
+    }
+  ],
+  "useExtendedLib": {
+    "weui": true
+  },
+  "usingComponents": {},
+  "window": {
+    "navigationBarTitleText": "NeedCodeStudio",
+    "navigationBarBackgroundColor": "@navBgColor",
+    "navigationBarTextStyle": "@text",
+    "backgroundColor": "@bgColor",
+    "backgroundColorTop": "@bgColorTop",
+    "backgroundColorBottom": "@bgColorBottom",
+    "backgroundColorContent": "@bgColorContent"
+  },
+  "sitemapLocation": "sitemap.json",
+  "__usePrivacyCheck__": true,
+  "lazyCodeLoading": "requiredComponents",
+  "componentFramework": "glass-easel",
+  "renderer": "skyline",
+  "rendererOptions": {
+    "skyline": {
+      "disableABTest": true,
+      "defaultDisplayBlock": true,
+      "defaultContentBox": true,
+      "tagNameStyleIsolation": "legacy",
+      "enableScrollViewAutoSize": true,
+      "keyframeStyleIsolation": "legacy"
+    }
+  },
+  "resolveAlias": {
+    "@/*": "/*"
+  },
+  "style": "v2",
+  "resizable": true,
+  "darkmode": true,
+  "themeLocation": "theme.json"
+}

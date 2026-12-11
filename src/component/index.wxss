@@ -1,0 +1,36 @@
+@import "./color.wxss";
+
+.need-miniprogram-glass view,
+.need-miniprogram-glass text,
+.need-miniprogram-glass button {
+  font-family: -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", sans-serif;
+}
+
+.need-miniprogram-glass {
+  /* global */
+  --size-1: 4px;
+  --size-2: 8px;
+  --size-3: 12px;
+  --size-4: 16px;
+  --size-5: 20px;
+  --size-6: 24px;
+  --size-7: 28px;
+  --size-8: 32px;
+
+  /* 在大多数情况下，矩形上的圆角半径默认为4个像素。对于小于32个像素的形状，转角将减少到2个像素。对于大型和超大组件，使用8像素和12像素角度。遵循iOS和Android的移动环境指南。 */
+  --border-radius-small: 2px;
+  --border-radius-medium: 4px;
+  --border-radius-large: 8px;
+
+  --font-size-small: 12px;
+  --font-size-medium: 14px;
+  --font-size-large: 18px;
+  --line-height-small: 16px;
+  --line-height-medium: 20px;
+  --line-height-large: 28px;
+
+  --z-index-max: 9999;
+  --width-max: 480px;
+}
+
+@import "./dark.wxss";

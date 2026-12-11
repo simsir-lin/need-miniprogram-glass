@@ -1,0 +1,11 @@
+<scroll-view class="height-full" scroll-y show-scrollbar="{{false}}">
+  <view class="page-full flex-center" style="background-image: url(https://liqui.design/backdrops/light.jpg);"></view>
+  <view class="flex-center">测试测试</view>
+  <view class="page-full flex-center" style="background-color: white"></view>
+</scroll-view>
+
+<view class="glass">
+  <glass-view height="80px" width="80px" ext-class="flex-center">
+    <view class="flex-center">abc</view>
+  </glass-view>
+</view>

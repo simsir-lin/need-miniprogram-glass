@@ -1,0 +1,7 @@
+<view class="need-miniprogram-glass glass-head" style="height: {{height ? height : (navbar.height + 4) + 'px'}};z-index: {{zIndex}};" wx:if="{{navbar}}">
+  <view class="glass-head-row" wx:for="{{[10,9,8,7,6,5,4,3,2,1]}}" wx:key="index" style="backdrop-filter: blur({{item}}px);"></view>
+  <view class="glass-head-bg" style="background: linear-gradient(to bottom, rgba({{rgb}}, {{alpha}}) 0%, rgba({{rgb}}, 0.01) 100%);"></view>
+  <view class="glass-head-slot">
+    <view style="width:100%;height: {{navbar.height - navbar.menuButtonRect.top + 4}}px;" class="ext-class"><slot></slot></view>
+  </view>
+</view>

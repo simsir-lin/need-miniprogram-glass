@@ -1,0 +1,7 @@
+<view class="need-miniprogram-glass glass-view" style="height:{{height}};width:{{width}};border-radius:{{radius >= 0 ? radius + 'px' : (height == 'auto' ? '0px' : height)}};{{shadow ? 'box-shadow: var(--nm-glass-shadow)' : ''}}">
+  <view class="glass-view-blur"></view>
+  <view class="glass-view-bg" style="background-color: rgba({{rgb}}, {{alpha}});"></view>
+  <view class="glass-view-slot ext-class">
+    <slot></slot>
+  </view>
+</view>

@@ -1,0 +1,56 @@
+{
+  "name": "need-miniprogram-glass",
+  "version": "1.0.0",
+  "keywords": [
+    "小程序",
+    "小程序组件",
+    "小程序ios",
+    "小程序液态玻璃",
+    "小程序UI"
+  ],
+  "description": "小程序玻璃效果组件库",
+  "main": "miniprogram_dist/index.js",
+  "miniprogram": "miniprogram_dist",
+  "types": "types/index.d.ts",
+  "scripts": {
+    "build": "gulp build-ui",
+    "docs": "gulp build-docs",
+    "lint": "eslint \"src/**/*.ts\"",
+    "test": "echo \"No test specified\""
+  },
+  "engines": {
+    "node": ">= 20.19.0"
+  },
+  "author": "linhaoyu",
+  "license": "ISC",
+  "files": [
+    "src",
+    "types",
+    "miniprogram_dist",
+    "project.config.json",
+    "tsconfig.json",
+    "README.MD"
+  ],
+  "devDependencies": {
+    "@miniprogram-component-plus/tabs": "^1.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "axios": "^1.22.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-promise": "^7.3.0",
+    "gulp": "^5.0.1",
+    "gulp-clean": "^0.4.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-eslint": "^6.0.0",
+    "gulp-htmlmin": "^5.0.1",
+    "gulp-if": "^3.0.0",
+    "gulp-replace": "^1.1.4",
+    "gulp-typescript": "^6.0.0-alpha.1",
+    "gulp-uglify": "^3.0.2",
+    "miniprogram-api-typings": "^5.3.1",
+    "through2": "^5.0.13",
+    "typedoc": "^0.28.20",
+    "typedoc-plugin-markdown": "^4.14.1",
+    "typescript": "^6.0.3"
+  }
+}

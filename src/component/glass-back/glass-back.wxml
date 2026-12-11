@@ -1,0 +1,7 @@
+<view class="need-miniprogram-glass glass-back" style="height: {{navbar.menuButtonRect.height}}px;width: {{navbar.menuButtonRect.height}}px;z-index: {{zIndex}};top: {{navbar.menuButtonRect.top}}px;{{navbar.menuButtonRect.right ? 'right:' + (navbar.menuButtonRect.right - navbar.menuButtonRect.height) + 'px' : '6px'}}" wx:if="{{navbar}}" catch:tap="back">
+  <glass-view shadow="{{shadow}}" rgb="{{rgb}}" alpha="{{alpha}}" height="{{navbar.menuButtonRect.height+'px'}}" width="{{navbar.menuButtonRect.height+'px'}}">
+    <view class="glass-back-icon">
+      <view></view>
+    </view>
+  </glass-view>
+</view>

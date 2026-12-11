@@ -1,0 +1,6 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "glass-view": "../../component/glass-view/glass-view"
+  }
+}
