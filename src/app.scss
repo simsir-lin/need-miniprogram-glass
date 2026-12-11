@@ -5,11 +5,17 @@
   page {
     background-color: #fafafa;
   }
+  .label {
+    color: #000;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
   page {
     background-color: #121212;
+  }
+  .label {
+    color: #fff;
   }
 }
 

@@ -1,5 +1,6 @@
 {
   "component": true,
+  "styleIsolation": "isolated",
   "usingComponents": {
     "glass-view": "../glass-view/glass-view"
   }

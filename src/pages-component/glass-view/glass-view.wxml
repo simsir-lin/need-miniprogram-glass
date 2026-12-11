@@ -1,5 +1,5 @@
 <glass-head ext-class="flex-center">
-  <view style="font-size: 14px;font-weight: 600;color: #333;">关于 Apple 用户体验</view>
+  <view style="font-size: 14px;font-weight: 600;" class="label">关于 Apple 用户体验</view>
 </glass-head>
 <glass-back home="/pages/index/index"></glass-back>
 

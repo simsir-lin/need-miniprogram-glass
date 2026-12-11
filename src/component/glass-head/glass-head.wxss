@@ -5,16 +5,25 @@
   width: 100%;
   top: 0;
   left: 0;
-  display: flex;
-  flex-direction: column;
 }
 
-.glass-head-bg {
+.glass-head-bg,
+.glass-head-blur,
+.glass-head-rows {
   position: absolute;
   width: 100%;
   height: 100%;
   left: 0;
   top: 0;
+}
+
+.glass-head-blur {
+  backdrop-filter: blur(1px);
+}
+
+.glass-head-rows {
+  display: flex;
+  flex-direction: column;
 }
 
 .glass-head-row {

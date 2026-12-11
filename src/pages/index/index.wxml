@@ -1,1 +1,3 @@
-<!-- <mp-cell value="玻璃容器" footer="glass-view" capture-catch:tap="to" data-page="/pages-component/glass-view/glass-view"></mp-cell> -->
+<view class="page-full flex-center">
+  <button capture-catch:tap="to" data-page="/pages-component/glass-view/glass-view">效果演示</button>
+</view>
