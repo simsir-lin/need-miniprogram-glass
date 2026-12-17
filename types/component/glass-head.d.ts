@@ -34,6 +34,11 @@ declare namespace NeedMiniprogramGlass.GlassHead {
       type: NumberConstructor
       value: number
     }
+    /** 是否固定在顶部，默认 false */
+    fixed: {
+      type: BooleanConstructor
+      value: boolean
+    }
     /** 层级，默认 99 */
     zIndex: {
       type: NumberConstructor

@@ -4,6 +4,7 @@
 /// <reference path="./component/glass-back.d.ts" />
 /// <reference path="./component/glass-view.d.ts" />
 /// <reference path="./component/glass-head.d.ts" />
+/// <reference path="./component/glass-modal.d.ts" />
 
 declare const NeedMiniprogramGlass: {
   /** 版本号 */

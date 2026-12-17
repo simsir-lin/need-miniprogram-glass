@@ -132,3 +132,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | --- | --- | --- |
 | cancel | 点击遮罩或取消按钮时触发 | `{ from: 'mask' \| 'button' }` |
 | confirm | 点击确认按钮时触发 | 无 |
+
+## 📝 更新日志
+
+详细版本变更请查看 [CHANGELOG.md](./CHANGELOG.md)。
