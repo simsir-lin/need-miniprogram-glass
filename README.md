@@ -1,8 +1,9 @@
 # need-miniprogram-glass
 
+![预览图](https://raw.githubusercontent.com/simsir-lin/need-miniprogram-glass/main/screenshot.png "预览图")
+
 ## 🙋 介绍
 由 [NeedCodeStudio.](https://needcodestudio.com) 开发的一套小程序玻璃风格组件库。
-
 
 ## 🔥 特性
 
