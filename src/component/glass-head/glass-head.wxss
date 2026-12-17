@@ -1,10 +1,14 @@
 @import '../index.wxss';
 
-.glass-head {
+.glass-head-fixed-true {
   position: fixed;
   width: 100%;
   top: 0;
   left: 0;
+}
+
+.glass-head-fixed-false {
+  position: relative;
 }
 
 .glass-head-bg,

@@ -1,9 +1,7 @@
-<glass-head ext-class="flex-center">
-  <view style="font-size: 14px;font-weight: 600;" class="label">关于 Apple 用户体验</view>
-</glass-head>
-<glass-back home="/pages/index/index"></glass-back>
-
 <scroll-view class="height-full" scroll-y show-scrollbar="{{false}}">
+  <glass-head ext-class="flex-center" fixed>
+    <view style="font-size: 14px;font-weight: 600;" class="label">关于 Apple 用户体验</view>
+  </glass-head>
   <view>
     <view class="article">
       <view class="article-header">
@@ -94,7 +92,7 @@
     </view>
   </view>
 
-  <view class="glass-view">
+  <view class="glass-view" bind:tap="onLikeTap">
     <glass-view shadow height="52px" ext-class="flex-center">
       <view style="font-size: 20px;">👍</view>
       <view style="font-size: 14px;margin-left: 4px;">点赞</view>
@@ -102,3 +100,7 @@
   </view>
 
 </scroll-view>
+
+<glass-back home="/pages/index/index"></glass-back>
+
+<glass-modal wx:if="{{showModal}}" title="提示" content="确定要为这篇文章点赞吗？" bind:cancel="onModalCancel" bind:confirm="onModalConfirm"></glass-modal>

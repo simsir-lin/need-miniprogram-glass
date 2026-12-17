@@ -24,6 +24,10 @@ Component({
       type: Number,
       value: alpha
     },
+    fixed: {
+      type: Boolean,
+      value: false
+    },
     zIndex: {
       type: Number,
       value: zIndex

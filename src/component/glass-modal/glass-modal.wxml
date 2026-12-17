@@ -1,0 +1,13 @@
+<view class="need-miniprogram-glass glass-modal-mask" style="z-index: {{zIndex}};" bind:tap="cancel" data-from="mask">
+  <view class="glass-modal" catch:tap="empty">
+    <view wx:if="{{title}}" class="glass-modal_title">{{ title }}</view>
+    <view wx:if="{{content}}" class="glass-modal_content">{{ content }}</view>
+    <view class="glass-modal_footer">
+      <block wx:if="{{cancelText}}">
+        <view class="glass-modal_footer--button" style="color:{{cancelColor}};background-color: rgba(255,255,255, 0.72);" catch:tap="cancel" data-from="button">{{ cancelText }}</view>
+        <view style="width: 16px;"></view>
+      </block>
+      <view class="glass-modal_footer--button" style="color:{{confirmColor}};background-color: rgba(255,255,255, 1);" catch:tap="confirm">{{ confirmText }}</view>
+    </view>
+  </view>
+</view>

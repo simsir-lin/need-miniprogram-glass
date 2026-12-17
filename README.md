@@ -33,7 +33,6 @@ import glass from 'need-miniprogram-glass'
 ### 尺寸单位
 为了兼容 PC 端 和 Pad 端，所有组件采用 `px` 作为尺寸单位，请在使用时注意。
 
-### 
 
 ### 暗黑模式
 所有组件自动适配`暗黑模式`，如需取消，请找到自己项目 `miniprogram_npm` 文件夹，打开 `miniprogram_npm/need-miniprogram-ui/dark.wxss`，把里面的内容清空即可（需保留dark.wxss文件）。
@@ -86,6 +85,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | height | String | `''` | 导航栏高度；为空时使用胶囊按钮计算出的高度 |
 | rgb | String | `var(--nm-glass-bg-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
 | alpha | Number | `0.8` | 背景色透明度，取值 0 - 1 |
+| fixed | Boolean | `false` | 是否固定在顶部 |
 | zIndex | Number | `99` | 层级 |
 
 **Events**
@@ -111,3 +111,24 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | 事件名 | 说明 | detail |
 | --- | --- | --- |
 | 无 | 该组件不向外发送事件（点击由组件内部处理返回逻辑） | - |
+
+### glass-modal 毛玻璃弹窗
+
+**Props**
+
+| 属性 | 类型 | 默认值 | 说明 |
+| --- | --- | --- | --- |
+| title | String | `''` | 弹窗标题；为空时不显示 |
+| content | String | `''` | 弹窗内容；为空时不显示 |
+| confirmText | String | `确定` | 确认按钮文案 |
+| cancelText | String | `取消` | 取消按钮文案；为空时不显示取消按钮 |
+| confirmColor | String | `rgba(0,0,0,0.72)` | 确认按钮文字颜色 |
+| cancelColor | String | `rgba(0,0,0,1)` | 取消按钮文字颜色 |
+| zIndex | Number | `99` | 层级 |
+
+**Events**
+
+| 事件名 | 说明 | detail |
+| --- | --- | --- |
+| cancel | 点击遮罩或取消按钮时触发 | `{ from: 'mask' \| 'button' }` |
+| confirm | 点击确认按钮时触发 | 无 |

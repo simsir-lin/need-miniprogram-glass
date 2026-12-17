@@ -5,13 +5,40 @@ Page({
    * 页面的初始数据
    */
   data: {
+    showModal: false
+  },
 
+  onLikeTap() {
+    this.setData({
+      showModal: true
+    })
+  },
+
+  onModalCancel() {
+    this.setData({
+      showModal: false
+    })
+    wx.showToast({
+      title: '取消'
+    })
+  },
+
+  onModalConfirm() {
+    this.setData({
+      showModal: false
+    })
+    wx.showToast({
+      title: '确定'
+    })
   },
 
   /**
    * 生命周期函数--监听页面加载
    */
   onLoad() {
+    // setTimeout(() => {
+    //   this.onLikeTap()
+    // }, 1000);
   },
 
   onResize(res) {

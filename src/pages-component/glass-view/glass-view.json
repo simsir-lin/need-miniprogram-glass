@@ -2,6 +2,7 @@
   "usingComponents": {
     "glass-back": "../../component/glass-back/glass-back",
     "glass-head": "../../component/glass-head/glass-head",
-    "glass-view": "../../component/glass-view/glass-view"
+    "glass-view": "../../component/glass-view/glass-view",
+    "glass-modal": "../../component/glass-modal/glass-modal"
   }
 }

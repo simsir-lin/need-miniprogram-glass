@@ -1,4 +1,4 @@
-<view class="need-miniprogram-glass glass-head" style="height: {{height ? height : (navbar.height + 4) + 'px'}};z-index: {{zIndex}};" wx:if="{{navbar}}">
+<view class="need-miniprogram-glass glass-head-fixed-{{fixed}}" style="height: {{height ? height : (navbar.height + 4) + 'px'}};z-index: {{zIndex}};" wx:if="{{navbar}}">
   <view class="glass-head-blur"></view>
   <view class="glass-head-rows">
     <view class="glass-head-row" wx:for="{{[6,5,4,3,2,1]}}" wx:key="index" style="backdrop-filter: blur({{item}}px);"></view>
