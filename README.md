@@ -66,7 +66,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | height | String | `auto` | 容器高度；非 `auto` 时同时作为圆角 |
 | width | String | `100%` | 容器宽度；为 `100%` 时自动设置 `flex-grow: 1`，否则设置 `flex-shrink: 0` |
 | rgb | String | `var(--nm-glass-bg-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
-| alpha | Number | `0.8` | 背景色透明度，取值 0 - 1 |
+| alpha | Number | `0.72` | 背景色透明度，取值 0 - 1 |
 | shadow | Boolean | `false` | 是否显示阴影 |
 | radius | Number | `-1` | 圆角，单位 `px`；小于 0 时使用 `height` 作为圆角 |
 | openType | String | `''` | 开放能力类型；传入后内部渲染透明 `<button>` 触发微信开放能力（如 `share`） |
@@ -104,7 +104,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | 属性 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | rgb | String | `var(--nm-glass-bg-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
-| alpha | Number | `0.8` | 背景色透明度，取值 0 - 1 |
+| alpha | Number | `0.72` | 背景色透明度，取值 0 - 1 |
 | shadow | Boolean | `true` | 是否显示阴影 |
 | zIndex | Number | `99` | 层级 |
 | home | String | `''` | 首页路径；页面栈只有一页时，点击返回将重启到该路径 |

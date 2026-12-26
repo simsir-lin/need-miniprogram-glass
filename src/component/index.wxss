@@ -35,7 +35,7 @@
   --nm-glass-bg-rgb: 255, 255, 255;
   --nm-glass-border: 1px solid rgba(255, 255, 255, 0.8);
   --nm-glass-shadow: rgba(0, 0, 0, 0.08) 0px 4px 16px;
-  --nm-glass-blur: blur(3px);
+  --nm-glass-blur: blur(4px);
 
   --nm-white-rgb: 255, 255, 255;
   --nm-white: rgb(var(--nm-white-rgb));
@@ -85,7 +85,7 @@
     --nm-glass-bg-rgb: 39, 39, 39;
     --nm-glass-border: 1px solid rgba(255, 255, 255, 0.2);
     --nm-glass-shadow: none;
-    --nm-glass-blur: blur(3px);
+    --nm-glass-blur: blur(4px);
 
     --nm-white-rgb: 0, 0, 0;
     --nm-black-rgb: 255, 255, 255;

@@ -2,8 +2,8 @@
   <view class="glass-view-blur"></view>
   <view class="glass-view-bg" style="background-color: rgba({{rgb}}, {{alpha}});"></view>
   <view class="glass-view-border" style="border-radius:{{radius >= 0 ? radius + 'px' : (height == 'auto' ? '0px' : height)}};"></view>
-  <view class="glass-view-mask glass-view-mask1"></view>
-  <view class="glass-view-mask glass-view-mask2"></view>
+  <view class="glass-view-mask glass-view-mask1" wx:if="{{rgb == 'var(--nm-glass-bg-rgb)'}}"></view>
+  <view class="glass-view-mask glass-view-mask2" wx:if="{{rgb == 'var(--nm-glass-bg-rgb)'}}"></view>
   <view class="glass-view-slot" wx:if="{{openType}}">
     <button class="clear-button" hover-class="none" class="ext-class" open-type="{{openType}}">
       <slot></slot>
