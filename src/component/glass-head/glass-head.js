@@ -1,5 +1,4 @@
 import {
-  alpha,
   zIndex
 } from "../config"
 
@@ -22,7 +21,7 @@ Component({
     },
     alpha: {
       type: Number,
-      value: alpha
+      value: 1
     },
     fixed: {
       type: Boolean,

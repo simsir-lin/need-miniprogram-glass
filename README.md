@@ -55,7 +55,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 ## 组件文档
 
 > 属性名在 wxml 中使用短横线写法，如 `openType` 写作 `open-type`。
-> `rgb` 默认取 CSS 变量 `--nm-glass-bg-rgb`，亮色模式为 `255, 255, 255`，暗夜模式为 `0, 0, 0`。
+> `rgb` 默认取 CSS 变量 `--nm-glass-bg-rgb`，亮色模式为 `255, 255, 255`，暗夜模式为 `39, 39, 39`。
 
 ### glass-view 毛玻璃容器
 
@@ -64,12 +64,14 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | 属性 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | height | String | `auto` | 容器高度；非 `auto` 时同时作为圆角 |
-| width | String | `100%` | 容器宽度 |
+| width | String | `100%` | 容器宽度；为 `100%` 时自动设置 `flex-grow: 1`，否则设置 `flex-shrink: 0` |
 | rgb | String | `var(--nm-glass-bg-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
 | alpha | Number | `0.8` | 背景色透明度，取值 0 - 1 |
 | shadow | Boolean | `false` | 是否显示阴影 |
 | radius | Number | `-1` | 圆角，单位 `px`；小于 0 时使用 `height` 作为圆角 |
-| openType | String | `''` | 开放能力类型 |
+| openType | String | `''` | 开放能力类型；传入后内部渲染透明 `<button>` 触发微信开放能力（如 `share`） |
+
+> 内置按压放大与松手回弹的液态玻璃交互动效。
 
 **Events**
 
@@ -85,7 +87,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | --- | --- | --- | --- |
 | height | String | `''` | 导航栏高度；为空时使用胶囊按钮计算出的高度 |
 | rgb | String | `var(--nm-glass-bg-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
-| alpha | Number | `0.8` | 背景色透明度，取值 0 - 1 |
+| alpha | Number | `1` | 背景色透明度，取值 0 - 1 |
 | fixed | Boolean | `false` | 是否固定在顶部 |
 | zIndex | Number | `99` | 层级 |
 
@@ -123,7 +125,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | content | String | `''` | 弹窗内容；为空时不显示 |
 | confirmText | String | `确定` | 确认按钮文案 |
 | cancelText | String | `取消` | 取消按钮文案；为空时不显示取消按钮 |
-| confirmColor | String | `rgba(0,0,0,0.72)` | 确认按钮文字颜色 |
+| confirmColor | String | `rgba(0,0,0,1)` | 确认按钮文字颜色 |
 | cancelColor | String | `rgba(0,0,0,1)` | 取消按钮文字颜色 |
 | zIndex | Number | `99` | 层级 |
 

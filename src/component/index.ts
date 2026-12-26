@@ -1,4 +1,6 @@
+import * as config from "./config"
+
 export default {
   version: 'develop',
-  alpha: 0.8
+  config
 }

@@ -92,10 +92,15 @@
     </view>
   </view>
 
-  <view class="glass-view" bind:tap="onLikeTap">
-    <glass-view shadow height="52px" ext-class="flex-center">
+  <view class="glass-view flex-center">
+    <glass-view shadow height="52px" width="100px" ext-class="flex-center" bind:tap="onLikeTap">
       <view style="font-size: 20px;">👍</view>
       <view style="font-size: 14px;margin-left: 4px;">点赞</view>
+    </glass-view>
+    <view style="width: 32px;"></view>
+    <glass-view shadow height="52px" open-type="share" ext-class="flex-center">
+      <view style="font-size: 20px;">🟢</view>
+      <view style="font-size: 14px;margin-left: 4px;">分享</view>
     </glass-view>
   </view>
 

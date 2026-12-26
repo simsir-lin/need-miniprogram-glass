@@ -54,7 +54,19 @@ gulp.task(`build-ts`, () => {
 })
 
 // 构建javascript
-gulp.task(`build-js`, () => copy('js'))
+gulp.task(`build-js`, () => {
+  return gulp
+          .src(`${config.src}/**/*.js`)
+          .pipe(
+            gulpUglify({
+              compress: {
+                drop_debugger: true,
+                unsafe_math: true
+              }
+            })
+          )
+          .pipe(gulp.dest(config.dist))
+})
 
 // 构建wxml
 gulp.task(`build-wxml`, () => {

@@ -28,6 +28,7 @@
 .glass-head-rows {
   display: flex;
   flex-direction: column;
+  background-color: transparent;
 }
 
 .glass-head-row {

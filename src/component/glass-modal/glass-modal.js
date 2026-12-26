@@ -19,7 +19,7 @@ Component({
     },
     confirmColor: {
       type: String,
-      value: 'rgba(0,0,0,0.72)'
+      value: 'rgba(0,0,0,1)'
     },
     cancelColor: {
       type: String,
