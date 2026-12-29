@@ -55,7 +55,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 ## 组件文档
 
 > 属性名在 wxml 中使用短横线写法，如 `openType` 写作 `open-type`。
-> `rgb` 默认取 CSS 变量 `--nm-glass-bg-rgb`，亮色模式为 `255, 255, 255`，暗夜模式为 `39, 39, 39`。
+> `rgb` 默认取 CSS 变量 `--nm-glass-bg-rgb`（亮色模式为 `255, 255, 255`，暗夜模式为 `39, 39, 39`）；`glass-head` 默认取 `--nm-glass-head-rgb`（亮色模式为 `255, 255, 255`，暗夜模式为 `13, 13, 13`）。
 
 ### glass-view 毛玻璃容器
 
@@ -86,7 +86,7 @@ declare namespace NeedMiniprogramGlass.xxxx {
 | 属性 | 类型 | 默认值 | 说明 |
 | --- | --- | --- | --- |
 | height | String | `''` | 导航栏高度；为空时使用胶囊按钮计算出的高度 |
-| rgb | String | `var(--nm-glass-bg-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
+| rgb | String | `var(--nm-glass-head-rgb)` | 背景色 RGB 值，形如 `255, 255, 255` |
 | alpha | Number | `1` | 背景色透明度，取值 0 - 1 |
 | fixed | Boolean | `false` | 是否固定在顶部 |
 | zIndex | Number | `99` | 层级 |

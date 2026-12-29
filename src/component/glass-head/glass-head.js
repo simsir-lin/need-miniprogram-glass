@@ -17,7 +17,7 @@ Component({
     },
     rgb: {
       type: String,
-      value: 'var(--nm-glass-bg-rgb)'
+      value: 'var(--nm-glass-head-rgb)'
     },
     alpha: {
       type: Number,

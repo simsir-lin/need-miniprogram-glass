@@ -98,9 +98,9 @@
       <view style="font-size: 14px;margin-left: 4px;">点赞</view>
     </glass-view>
     <view style="width: 32px;"></view>
-    <glass-view shadow height="52px" open-type="share" ext-class="flex-center">
+    <glass-view shadow height="52px" open-type="share" ext-class="flex-center" rgb="0, 201, 80">
       <view style="font-size: 20px;">🟢</view>
-      <view style="font-size: 14px;margin-left: 4px;">分享</view>
+      <view style="font-size: 14px;margin-left: 4px;color: #fff;">分享</view>
     </glass-view>
   </view>
 
