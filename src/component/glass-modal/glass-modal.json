@@ -1,5 +1,7 @@
 {
   "component": true,
-  "usingComponents": {},
+  "usingComponents": {
+    "glass-view": "../glass-view/glass-view"
+  },
   "styleIsolation": "apply-shared"
 }

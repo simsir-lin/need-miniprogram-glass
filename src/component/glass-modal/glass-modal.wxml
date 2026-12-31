@@ -4,10 +4,14 @@
     <view wx:if="{{content}}" class="glass-modal_content">{{ content }}</view>
     <view class="glass-modal_footer">
       <block wx:if="{{cancelText}}">
-        <view class="glass-modal_footer--button" style="color:{{cancelColor}};background-color: rgba(255,255,255, 0.72);" catch:tap="cancel" data-from="button">{{ cancelText }}</view>
+        <glass-view alpha="0.5" catch:tap="cancel" data-from="button" height="40px" ext-class="glass-modal_footer--button">
+          <view style="color:{{cancelColor}};">{{ cancelText }}</view>
+        </glass-view>
         <view style="width: 16px;"></view>
       </block>
-      <view class="glass-modal_footer--button" style="color:{{confirmColor}};background-color: rgba(255,255,255, 1);" catch:tap="confirm">{{ confirmText }}</view>
+      <glass-view alpha="0.9" catch:tap="confirm" height="40px" ext-class="glass-modal_footer--button">
+        <view style="color:{{confirmColor}};">{{ confirmText }}</view>
+      </glass-view>
     </view>
   </view>
 </view>
